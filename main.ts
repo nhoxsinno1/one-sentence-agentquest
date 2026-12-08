@@ -8,6 +8,10 @@
 // a rare badge when it fills. Users come back daily to protect the streak
 // (loss aversion), and every finished streak becomes a badge mint — one
 // concrete change to the check-in flow that moves both metrics at once.
+//
+// Why this sentence: the streak turns a daily habit into a visible promise
+// (seven days, one rare badge), so skipping a day feels like losing
+// something already earned, and each completed streak is a mint by design.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
